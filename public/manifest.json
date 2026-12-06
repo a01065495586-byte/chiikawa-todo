@@ -1,0 +1,17 @@
+{
+  "name": "Chiikawa Todo",
+  "short_name": "ChiikawaTodo",
+  "description": "오리지널 AI 캐릭터와 함께하는 모바일 퍼스트 할 일 관리 PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#fdf2f8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
